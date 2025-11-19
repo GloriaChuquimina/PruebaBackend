@@ -1,0 +1,15 @@
+{
+  "name": "api-tasks",
+  "version": "1.0.0",
+  "description": "API REST de tareas con Node, Express y PostgreSQL en la nube",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.19.0",
+    "pg": "^8.11.0"
+  }
+}
